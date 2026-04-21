@@ -1,5 +1,5 @@
-# Lab Guide for Cisco Live Amsterdam 2026: LABXXX-1234
+# Lab Guide for Cisco Live Amsterdam 2026: LABENS-2010
 
-Web guide link: https://cl-wil.ciscolabs.com/{repo_name}/
+Web guide link: https://cl-wil.ciscolabs.com/79eb6dd1f6/
 
-PDF guide link: https://cl-wil.ciscolabs.com/{repo_name}/pdf/document.pdf
+PDF guide link: https://cl-wil.ciscolabs.com/79eb6dd1f6/pdf/document.pdf

@@ -2,7 +2,7 @@
 
 Cloud management with device configuration represents a significant evolution of Cloud Monitoring for Catalyst, which has enabled users to integrate their C9000 series switches into the Meraki dashboard to view switch statistics, configuration details and troubleshooting tools. Building on this foundation, cloud-managed IOS XE switches with device configuration allow the choice to access to the Cloud CLI from dashboard, empowering users to leverage the benefits of cloud management, while maintaining access to all of the capabilities of the underlying IOS XE firmware.
 
-## What's New? 
+## What's New?  test
 
 - Configuration Source:Device is the evolution of Cloud Monitoring for Catalyst
 - Dashboard-based onboarding experience (no application required)<br>

@@ -519,21 +519,22 @@ Overall process of the onboarding
 
 | Feature | Supported Models/Family | Minimum Required License |
 | --- | --- | --- |
-| `SmartPort Automation (early access - coming soon)` | MS390 / C9200 / C9300 / C9500H | Enterprise |
-| `UAC Uplink Allow List (early access)` | MS390 / C9200 / C9300 / C9500H | Enterprise |
-| `Live Tool - Multicast` | MS390 / C9200 / C9300 / C9500H | Enterprise |
-| `Virtual Routing and Forwarding (VRF)` | MS390 / C9200 / C9300 / C9500H | Enterprise |
-| `VRRP` | MS390 / C9200 / C9300 / C9500H | Enterprise |
-| `Configure Allowed VLAN DB on LSP` | MS390 / C9200 / C9300 / C9500H | Enterprise |
-| `Cloud EVPN Fabric` | C9300X and C9500H | Advanced |
-| `Border Gateway Protocol (BGP)` | MS390 / C9200 / C9300 / C9500H | Enterprise |
-| `Routed Ports` | MS390 / C9200 / C9300 / C9500H | Enterprise |
-| `In-Service Software Upgrade (ISSU)` | C9500H | Enterprise |
-| `StackWise Virtual` | MS390 / C9200 / C9300 / C9500H | Enterprise |
-| `Rapid Per-VLAN STP (RPVST+)` | MS390 / C9200 / C9300 / C9500H | Enterprise |
-| `Uplink Auto-Configuration (UAC) Enhancements` | MS390 / C9200 / C9300 / C9500H | Enterprise |
-| `Sticky MAC allow list` | MS390 / C9200 / C9300 / C9500H | Enterprise |
-| `Cloud EVPN Fabric enhancements: EVPN Multihoming and Catalyst 9500H support` | C9300X and C9500H | Advanced |
+| `SmartPort Automation (early access - coming soon)` | MS390/C9200/C9300/C9500H    | Enterprise |
+| `UAC Uplink Allow List (early access)` | MS390/C9200/C9300/C9500H    | Enterprise |
+| `Live Tool - Multicast` | MS390/C9200/C9300/C9500H    | Enterprise |
+| `Virtual Routing and Forwarding (VRF)` | MS390/C9200/C9300/C9500H    | Enterprise |
+| `VRRP` | MS390/C9200/C9300/C9500H    | Enterprise |
+| `Configure Allowed VLAN DB on LSP` | MS390/C9200/C9300/C9500H    | Enterprise |
+| `Cloud EVPN Fabric` | C9300X and C9500H    | Advanced |
+| `Border Gateway Protocol (BGP)` | MS390/C9200/C9300/C9500H    | Enterprise |
+| `Routed Ports` | MS390/C9200/C9300/C9500H    | Enterprise |
+| `In-Service Software Upgrade (ISSU)` | C9500H    | Enterprise |
+| `StackWise Virtual` | MS390/C9200/C9300/C9500H    | Enterprise |
+| `Rapid Per-VLAN STP (RPVST+)` | MS390/C9200/C9300/C9500H    | Enterprise |
+| `Uplink Auto-Configuration (UAC) Enhancements` | MS390/C9200/C9300/C9500H    | Enterprise |
+| `Sticky MAC allow list` | MS390 / C9200/C9300/C9500H    | Enterprise |
+| `Cloud EVPN Fabric enhancements: EVPN Multihoming and Catalyst 9500H support` | C9300X and C9500H    | Advanced |
+
 
 Key UAC improvements in 17.18.3:
 

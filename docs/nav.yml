@@ -1,0 +1,7 @@
+nav:
+- Home: index.md
+- Meraki: merakin.md
+- Overview:
+  - Lab Overview: overview.md
+- Lab:
+  - Meraki Cloud Native Lab: lab_content.md

@@ -1,7 +1,7 @@
 
 ## Introduction to Meraki
 
-## Enhance reliability and security test
+## Enhance reliability and security
 
 One of the most-asked questions about a cloud-first network revolves
 around reliability and security. The Meraki platform has the highest

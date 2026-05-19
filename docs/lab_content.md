@@ -782,7 +782,7 @@ Create VLAN 200 , VLAN 300 and VLAN 500 with the following settings
 ![](./assets/image58.png)![](./assets/image59.png)
 
 !!! note
-  Please ensure to unselect the **V4 Uplink**
+    Please ensure to unselect the **V4 Uplink**
 
 Navigate to ***Switching > Switch Settings*** section, let\'s change the MTU
 for this lab to 1500,

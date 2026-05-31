@@ -4,8 +4,8 @@ The purpose of this lab is to help you familiarize yourself with
 Cloud-Native IOS XE Configuration Source:Device and Configuration Source:Cloud Mode
 
 Over the course of this lab, you will learn how to onboard switches to
-Cloud Native IOSXE, you also will be able to test some
-of the features that Merak Catalyst offers.
+Cloud Native IOS XE, you also will be able to test some
+of the features that Meraki Catalyst offers.
 
 The LAB provides a comprehensive overview of how to leverage Meraki
 Cloud for Catalyst switches, Meraki provides an open extensible Cloud
@@ -28,7 +28,7 @@ Upon completion of this lab, you will know:
 
 Disclaimer
 
-This training document is aimed at familiarizing with Cloud-Native IOSXE 
+This training document is aimed at familiarizing with Cloud-Native IOS XE 
 Configuration Source:Device and Configuration Source:Cloud Mode. 
 Although the lab design and configuration examples could be used as a reference, it's not a real
 design, thus not all recommended features are used, or enabled

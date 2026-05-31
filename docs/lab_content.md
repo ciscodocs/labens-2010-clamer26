@@ -249,7 +249,7 @@ From ***Switching > Switches > Switch*** page click on "config history" tab
 ![](./assets/image27.png)
 
 !!! note
-    NOTE: this feature will take around 5 minutes to be available after the onboarding as tool need to get the show run from the device.
+     this feature will take around 5 minutes to be available after the onboarding as tool need to get the show run from the device.
 
 On this menu Meraki Dashboard presents two different configuration versions, the running configuration and previous configuration versions automatically created after a change.
 
@@ -1069,8 +1069,7 @@ switches.
 
 ### Staged upgrades
 
-!!! note
-   This section is informational only. Do not schedule or start an upgrade during the lab 
+!!! note This section is informational only. Do not schedule or start an upgrade during the lab 
 
 Staged Upgrades allows administrators to divide a network of switches
 into smaller groups which can have firmware upgraded at separate times.

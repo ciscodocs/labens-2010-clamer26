@@ -29,20 +29,19 @@ Step 2: Verify access to the Meraki dashboard.
 Step 3: Ensure reachability.
 ![](./assets/image2.png)
 
-Step 4: Determine the dashboard network(s) for Hybrid Operation Mode.
+Step 4: Determine the dashboard network(s) for Configuration Source:Device
 
 Add the Configuration Source:Device switches to an existing or new dashboard network.<br>
 Networks must be the "switch" or "combined" type.
 
-Complete information about configuration prerequisites can be found
-[link](https://documentation.meraki.com/MS/Cloud-Native_IOS_XE/Connect_Hybrid_Operating_Mode_Catalyst_Switch_to_Dashboard?mt-draft=true).
+Complete information about configuration prerequisites can be found [here](https://documentation.meraki.com/MS/Cloud-Native_IOS_XE/Connect_Hybrid_Operating_Mode_Catalyst_Switch_to_Dashboard?mt-draft=true):
 
 !!! note 
     For lab purposes, we have ensured that the switch met the needed for onnectivity to the cloud.
 
 ##Cloud Management with IOS XE (Configuration Source:Device) Onboarding
 
-### Loging to Meraki Dashboard
+### Login to Meraki Dashboard
 
 Access the Meraki Dashboard on the following link using the provided credentials in the overview section.
 [https://dashboard.meraki.com](https://dashboard.meraki.com)
@@ -181,7 +180,7 @@ Click in ***Next*** and finally in ***Add to network***
 ![](./assets/image12.png)
 
 
-#### Verify Switch is claim and added to the Network
+#### Verify the switch is claimed and added to the network
 
 You can now go to ***Switching > Switches*** to confirm the switch is added to the network.
 
@@ -433,7 +432,7 @@ From here you can configure to receive alerts by email
 
 ***Note: All the features showed in section 3 are also available for Configuration Source:Cloud***
 
-## Removing the device from Meraki Cloud Management configuration Source:Device
+## Removing the device from Configuration Source:Device
 
 It is required to remove the switch from Hybrid Mode to migrate it to
 Native IOSXE Changing from one service to another will be supported in
@@ -478,7 +477,7 @@ and its supported switch
 models [here](https://documentation.meraki.com/MS/Cloud-Native_IOS_XE/Cloud-Native_IOS_XE_Overview).
 
 
-## Cloud Operating Mode Pre-checks
+## Configuration Source:Cloud Pre-checks
 
 We have 5 steps that we need to follow to prepare us for onboarding.
 
@@ -553,7 +552,7 @@ Cloud EVPN Fabric enhancements:
 
 
 
-## Onboarding the switch to Cloud Operation Mode 
+## Onboarding the switch to Configuration Source:Cloud
 
 
 !!! note 

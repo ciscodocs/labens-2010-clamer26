@@ -34,7 +34,8 @@ Step 4: Determine the dashboard network(s) for Configuration Source:Device
 Add the Configuration Source:Device switches to an existing or new dashboard network.<br>
 Networks must be the "switch" or "combined" type.
 
-Complete information about configuration prerequisites can be found [here](https://documentation.meraki.com/MS/Cloud-Native_IOS_XE/Connect_Hybrid_Operating_Mode_Catalyst_Switch_to_Dashboard?mt-draft=true):
+Complete information about configuration prerequisites can be found here:
+[link](https://documentation.meraki.com/MS/Cloud-Native_IOS_XE/Connect_Hybrid_Operating_Mode_Catalyst_Switch_to_Dashboard?mt-draft=true):
 
 !!! note 
     For lab purposes, we have ensured that the switch met the needed for onnectivity to the cloud.
@@ -167,7 +168,7 @@ In the Add devices to network window, choose the Dashboard Network for your sw
 
 ![](./assets/image10.png)
 
-Select Hybrid operating mode and enter level 15 privilege credentials for the switch<br>
+Select Configuration Source:Device and enter level 15 privilege credentials for the switch<br>
 !!! note
     In this case you are going to use the <br>
     Username:CiscoLive<br>
@@ -196,7 +197,7 @@ Refreshning the page you are going to see dashboard mentioning that the onboardi
 
 ![](./assets/image13.png)
 
-Now you can enjoy all the features that Meraki Dashboard provides for Hybrid Operating Mode
+Now you can use the features that Meraki Dashboard provides for Configuration Source:Device
 
 ## Meraki Configuration Source:Device Mode Features 
 
@@ -205,20 +206,20 @@ Now you can enjoy all the features that Meraki Dashboard provides for Hybrid Ope
 The Cloud CLI is a fully interactive CLI terminal hosted right in the
 Meraki dashboard for your cloud-native IOS XE Catalyst switches and
 wireless controllers.<br>
-When launching the cloud CLI terminal, dashboard
+When launching the Cloud CLI terminal, dashboard
 will initiate a secure direct terminal session inside the Meraki Tunnel
 to your Catalyst device. Once connected, you will have the same terminal
 CLI experience you would have if you were to open your own direct VTY
 session.
 
-We can access the Cloud Cli through ***Switching > Switch > Cloud CLI tab***
+We can access the Cloud CLI through ***Switching > Switch > Cloud CLI tab***
 
 In order to be able to configure the switches directly from dashboard , we will need to change the settings
 Please click in ***Organization settings***
 
 ![](./assets/cloudcli1.png)
 
-Change the seeting to ***Configuration access***
+Change the setting to ***Configuration access***
 
 ![](./assets/cloudcli2.png)
 
@@ -238,8 +239,8 @@ Once you close the Terminal under the Session History you will be able to get th
 It specifies if the user , type of sessions , session log and the config performed if it was a configuration type session<br>
 
 ![](./assets/image23.png)
-
-Please check the [Cloud CLITerminal](https://documentation.meraki.com/MS/Cloud-Native_IOS_XE/Cloud_CLI_for_cloud-native_IOS_XE) documentation for more information
+ 
+Please check the [Cloud CLI Terminal](https://documentation.meraki.com/MS/Cloud-Native_IOS_XE/Cloud_CLI_for_cloud-native_IOS_XE) documentation for more information
 
 ### Config history Tool
 
@@ -341,47 +342,6 @@ After the tags are created and assigned, they can be used on the search bar for 
 
 ![](./assets/image32.png)
 
-### Cloud Monitoring Upgrades
-
-!!! info
-    The intention of this section is informative only; Hybrid Operation
-    is supported only in the latest IOSXE version hence there is no image
-    available to upgrade
-
-Lab is currently running the latest version supported in Meraki Catalyst
-Cloud Monitoring
-
-Hybrid Operation for Catalyst allows upgrading the version of IOS XE on a monitored Catalyst switch using a simple centralized interface in Dashboard.
-
-Performing IOS XE upgrades
-
-A new section is available for Cloud Monitored devices. Within ***Organization > Firmware Upgrades***, the Schedule Upgrades tab contains a
-section for Cloud Monitored.
-
-![](./assets/image33.png)
-
-![](./assets/image34.png)
-
-Within the Cloud Monitoring section, select one or more switches toupgrade.
-
-![](./assets/image35.png)
-
-Click Schedule Upgrade and confirm the desired target version for eachswitch.
-
-![](./assets/image36.png)
-
-Select if you would like to perform the upgrade now or schedule a futuretime. Note that all time selections are in the time zone assigned to thenetwork in Dashboard.
-
-![](./assets/image37.png)
-
-![](./assets/image38.png)
-
-After confirming, the status can be viewed in the status column.<br>
-Upgrades can be canceled before starting but not while in progress.
-
-For upgrades initiated using "upgrade now", there is a five-minute delay to permit cancellation before the process begins.
-
-![](./assets/image39.png)
 
 ### Switching Monitoring and Application Visibility 
 
@@ -430,13 +390,12 @@ From here you can configure to receive alerts by email
 
 ![](./assets/image47.png)
 
-***Note: All the features showed in section 3 are also available for Configuration Source:Cloud***
+***Note: The monitoring and troubleshooting features shown in the Configuration Source:Device section are also available for Configuration Source:Cloud***
 
 ## Removing the device from Configuration Source:Device
 
-It is required to remove the switch from Hybrid Mode to migrate it to
-Native IOSXE Changing from one service to another will be supported in
-future releases.
+Before onboarding the switch to Configuration Source:Cloud, remove it from Configuration Source:Device. 
+Direct migration between Configuration Source:Device and Configuration Source:Cloud is planned for a future release.
 
 Go to ***Switching > Switches***
 
@@ -463,12 +422,11 @@ With the release of IOS XE 17.15, we are beginning an exciting
 transition from a container-based architecture to one based on native
 IOS XE with support for Meraki cloud management.
 
-Cloud Operating Mode is the new version for fully cloud-managed Catalyst
-switches, adding Cloud CLI and native IOS XE to the previous generation
+Configuration Source:Cloud is the fully cloud-managed option for Catalyst switches, 
+adding Cloud CLI and native IOS XE to the previous generation
 of cloud management. 
 
-In cloud operating mode, configurations are managed via the dashboard
-and delivered entirely from the cloud.
+In Configuration Source:Cloud, configurations are managed via the dashboard
 
 This capability also offers a read-only Cloud CLI terminal you can use
 to view the entire running-configuration or perform advanced
@@ -476,7 +434,7 @@ troubleshooting using IOS XE show commands. Learn more about this mode
 and its supported switch
 models [here](https://documentation.meraki.com/MS/Cloud-Native_IOS_XE/Cloud-Native_IOS_XE_Overview).
 
-
+ 
 ## Configuration Source:Cloud Pre-checks
 
 We have 5 steps that we need to follow to prepare us for onboarding.
@@ -496,14 +454,13 @@ Step 3: Ensure reachability.
 
 ![](./assets/image2.png)
 
-Step 4: Determine the dashboard network(s) for Cloud Operation Mode
+Step 4: Determine the dashboard network(s) for Configuration Source:Cloud
 
-Add the cloud monitoring switches to an existing or new dashboard
-network.
+Add the Configuration Source:Cloud switches to an existing or new dashboard network.
 
 Networks must be the \"switch\" or \"combined\" type.
 
-Complete information about configuration prerequisites can be found
+Complete information about configuration prerequisites can be found here:
 [(https://documentation.meraki.com/MS/Cloud-Native_IOS_XE/Migration_from_CLI-managed_Catalyst_Switches_to_Meraki-managed_Mode).
 
 For lab purposes, we have ensured that the switch met the needed connectivity to the cloud.
@@ -514,7 +471,7 @@ Overall process of the onboarding
 
 ## What's New? 
 
-### Additional Features in 17.18.3
+### Additional Features in 17.18.3 (For this lab we are using 17.18.2)
 
 | Feature | Supported Models/Family | Minimum Required License |
 | --- | --- | --- |
@@ -551,12 +508,11 @@ Cloud EVPN Fabric enhancements:
 
 
 
-
 ## Onboarding the switch to Configuration Source:Cloud
 
 
 !!! note 
-    First part of onboarding is the same as Hybrid Operation Mode if you complete the onboarding of Hybrid you can move to section 6.3.2
+    The first part of onboarding is similar to Configuration Source:Device. If you already completed Configuration Source:Device and removed the switch from it, continue to section 6.3.2
 
 ### Configuring the Switch  
 
@@ -679,7 +635,7 @@ your switch and click Next.
 
 ![](./assets/image10.png)
 
-Choose Cloud Operating Mode
+Choose Cloud Configuration
 
 ![](./assets/image522.png)
 
@@ -728,7 +684,7 @@ You can now go to ***Switching > Switches*** to confirm the switch is added to t
 
 ![](./assets/image53.png)
 
-Now the catalyst switch is again visible using Meraki Cloud Operation Mode
+Now the Catalyst switch is visible using Configuration Source:Cloud
 
 ![](./assets/image54.png)
 
@@ -736,8 +692,10 @@ Now the catalyst switch is again visible using Meraki Cloud Operation Mode
 
 ### Creating VLANs and Virtual Interfaces
 
-Now that the Catalyst switch is onboarded for Cloud management, We can
-make configuration changes, Let\'s configure some VLANs and virtual
+Now that the Catalyst switch is onboarded to Configuration Source:Cloud, We can
+make configuration changes, 
+
+Let\'s configure some VLANs and virtual
 interfaces in the switch
 
 Click on ***Switching > Configure > Routing & DHCP***
@@ -810,8 +768,8 @@ available on the Cisco Meraki MS platform, and walks through an example
 packet capture for reference purposes.
 
 More information about Catalyst Meraki OSPF capabilities can be found on
-the following
-[[link]{.underline}](https://documentation.meraki.com/MS/Layer_3_Switching/MS_OSPF_Overview)
+the following here:
+[link](https://documentation.meraki.com/MS/Layer_3_Switching/MS_OSPF_Overview)
 
 Peer the C9300M switch with Router C8000v over VLAN 300 in OSPF area 0.
 
@@ -881,7 +839,7 @@ Choose VLAN 500 and configure it as DHCP server
 
 ![](./assets/image76.png)
 
-Clock on save now DHCP is running in VLAN 500
+Click on save now DHCP is running in VLAN 500
 
 ### Access Policies
 
@@ -979,14 +937,14 @@ This can be assigned as well during the radius authentication/authorization proc
 
 ### Cloud CLI
 
-Now you can run commands directly into Meraki Dashboard , this is just a
-read-only console that can help to run commands for troubleshooting that
-are not currently not supported from Dashboard.
+Now you can run commands directly into Meraki Dashboard , this is a read-only console for running IOS XE 
+show commands and troubleshooting 
+commands that are not currently available directly in Dashboard..
 
 ![](./assets/image89.png)
 
 
-### Smart Ports
+### SmartPorts
 
 SmartPorts aim to solve the problem of highly repetitive and error-prone port configurations. Whether you have the same or a variety of port settings and attributes at each of your sites, SmartPorts allow you to create a set of attributes once (the Profile). You can then bind the Profile to one or thousands of ports, making initial and ongoing configuration a breeze.
 
@@ -1086,7 +1044,7 @@ Navigate to ***Switching > Configure > Switch*** templates and create a new swit
 
 ![](./assets/image96.png)
 
-Select a descriptive name and the switch mode "C9300-24 (UX)"l to be
+Select a descriptive name and the switch mode "C9300-24(UX)" to be
 configured.
 
 ![](./assets/image97.png)
@@ -1112,8 +1070,7 @@ switches.
 ### Staged upgrades
 
 !!! note
-   The intention of this section is informative only, please do not
-  perform the upgrade as it could take several minutes. 
+   This section is informational only. Do not schedule or start an upgrade during the lab 
 
 Staged Upgrades allows administrators to divide a network of switches
 into smaller groups which can have firmware upgraded at separate times.

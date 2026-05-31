@@ -706,7 +706,7 @@ The following page is displayed click on "create interface"
 
 ![](./assets/image56.png)
 
-First we need to create Vlan1 interface to ensure reachability to the Dashboard
+First we need to create Vlan1 interface to ensure reachability to the Dashboard:<br>
 Create interface VLAN 1 with the following values , ensure to enable the ***"Preferred uplink"***
 
 Based on your POD# please assign the following ip

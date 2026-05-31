@@ -28,8 +28,7 @@ Upon completion of this lab, you will know:
 
 Disclaimer
 
-This training document is aimed at familiarizing with Cloud-Native IOS XE 
-Configuration Source:Device and Configuration Source:Cloud Mode. 
+This training document is aimed at familiarizing with Catalyst Cloud-Native IOS XE Configuration Source:Device and Configuration Source:Cloud. 
 Although the lab design and configuration examples could be used as a reference, it's not a real
 design, thus not all recommended features are used, or enabled
 optimally. For design-related questions please contact your

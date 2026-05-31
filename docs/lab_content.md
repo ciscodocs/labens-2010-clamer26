@@ -1069,7 +1069,8 @@ switches.
 
 ### Staged upgrades
 
-!!! note This section is informational only. Do not schedule or start an upgrade during the lab 
+!!! note 
+    This section is informational only. Do not schedule or start an upgrade during the lab 
 
 Staged Upgrades allows administrators to divide a network of switches
 into smaller groups which can have firmware upgraded at separate times.

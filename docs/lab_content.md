@@ -411,7 +411,9 @@ Click "Remove" on the following confirmation message
 ![](./assets/image50.png)
 
 This action will push an Embedded Event Manager (EEM) script to the
-switch to remove all the configuration of cloud monitoring.
+switch to remove all the configuration of Configuration Source Device.
+
+!!! note Please allow the script to run , this could take around 10 min
 
 ??? tip "Congratulations"
     **You have finished the Catalyst Hybrid Operadion part.**

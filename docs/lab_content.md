@@ -413,7 +413,9 @@ Click "Remove" on the following confirmation message
 This action will push an Embedded Event Manager (EEM) script to the
 switch to remove all the configuration of Configuration Source Device.
 
-!!! note Please allow the script to run , this could take around 10 min
+
+!!! note
+    Please allow the script to run , this could take around 10 min
 
 ??? tip "Congratulations"
     **You have finished the Catalyst Hybrid Operadion part.**
@@ -643,8 +645,8 @@ Choose Cloud Configuration
 
 Click ***Next > Add to Network***
 
-After a couple of minutes the switch will reload , in the switch the
-following log is seen
+***After a couple of minutes the switch will run a facotry reset , in the switch the
+following log is seen***
 
 ```ios
 May 31 07:27:19.433: %MERAKI_MGRD-5-PRI_TUNNEL_STATE: Switch 1 R0/0:
@@ -660,6 +662,8 @@ Chassis 1 reloading, reason - Migrating to Meraki Managed mode
 If you are connected by console you are going to be able to see the
 following logs indicating that the switch was able to boot in Meraki
 mode correctly
+
+
 
 ```ios
 Booting in Meraki mode

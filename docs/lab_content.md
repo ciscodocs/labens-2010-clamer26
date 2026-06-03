@@ -956,7 +956,7 @@ SmartPorts aim to solve the problem of highly repetitive and error-prone port co
 
 With SmartPorts, a Profile can be bound directly to a port from its configuration UI, or assigned to it dynamically with the help of Automation. An Automation is a user-defined sequential logic that allows the switch to detect and identify the device connected on a port and modify the port’s configuration using profiles.
 
-Please go to ***Switching > Smart Ports.***
+Please go to ***Switching > Port Profiles.***
 First, we need to create a Profile. Click on "+Add profile".
 Configure the port with the values that you want and click Save.
 
@@ -1046,7 +1046,7 @@ configuration, they can easily be deployed and updated using switch
 templates. Within a template network, a switch template defines the
 per-port configuration for a group of switches.
 
-Navigate to ***Switching > Configure > Switch*** templates and create a new switch template.
+In the Network Template Navigate to ***Switching > Configure > Switch templates*** and create a new switch template.
 
 ![](./assets/image96.png)
 

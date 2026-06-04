@@ -715,13 +715,15 @@ The following page is displayed click on "create interface"
 First we need to create Vlan1 interface to ensure reachability to the Dashboard:<br>
 Create interface VLAN 1 with the following values , ensure to enable the ***"Preferred uplink"***
 
-Based on your POD# please assign the following ip
+<span style="color: red;">Based on your POD# please assign the following ip </span> 
 
 POD1 - 10.10.10.250<br>
 POD2 - 10.10.10.251<br>
 POD3 - 10.10.10.252<br>
 POD4 - 10.10.10.253<br>
 POD5 - 10.10.10.254<br>
+
+</span> 
 
 ![](./assets/vlan1.png)
 
